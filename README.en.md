@@ -1,47 +1,32 @@
 # HEDAX
-**Pioneering Intelligence & Trade.**
 
-[فارسی](README.md) · [Brand guide PDF](HEDAX-Brand-Guide-FA.pdf)
+**Pioneering Intelligence & Trade**
 
-HEDAX brings trade, sourcing and business operations together with digital tools. This repository is the reference for its visual and verbal identity.
+[Persian brand guide · v2.0](HEDAX-Brand-Guide-FA.pdf) · [فارسی](README.md) · [Product gallery](https://github.com/ali-hedax)
 
-## Brand reference
+This repository is the reference for HEDAX’s visual identity and voice. Use the Persian guide for logo selection, clear space, background treatments and writing examples.
 
-The existing [Persian brand guide v2.0](HEDAX-Brand-Guide-FA.pdf) covers brand foundations, logo usage, color, typography, imagery, tone of voice and applications.
+## Visual identity
 
-| Color | Hex |
+| Colour | Hex |
 | --- | --- |
 | Dark Carbon | `#1A202C` |
 | Tech Blue | `#3182CE` |
 | Metallic Silver | `#E2E8F0` |
 | Steel Gray | `#4A5568` |
 
-Typography: Vazirmatn for Persian and Montserrat for English. Use the PDF for exact logo and layout rules.
+Use **Vazirmatn** for Persian and **Montserrat** for English. Each product name carries the “by HEDAX” signature.
 
 ## Products
 
-| Product | Purpose | Status |
+| Product | Purpose | Access |
 | --- | --- | --- |
-| [Manage by HEDAX](https://managebyhedax.ir) | Dealership operations platform: from intake to delivery, in full view | First module (accident repair) in daily use at an Iran Khodro dealership |
-| [Source by HEDAX](https://sourcebyhedax.ir/fa) | Persian/English auto parts commerce and custom sourcing | Pre-launch; the public site is online |
+| [Manage by HEDAX](https://managebyhedax.ir/) | Coordinate workshop intake, repairs, parts and delivery | Dealership staff |
+| [Source by HEDAX](https://sourcebyhedax.ir/fa) | Find parts and request custom sourcing | Public storefront |
+| [Pilot by HEDAX](https://pilot.hedax.ir/) | Review service health and prepare articles for approval | Private workspace |
 
-Both products follow the "X by HEDAX" pattern defined by this guide: a flat wordmark, a blue tab on the first letter and the "by HEDAX" signature.
+[Explore the bilingual portfolio](https://github.com/ali-hedax) · [Contact HEDAX](mailto:hedayatshodehali@gmail.com)
 
-## Repositories
+## Usage rights
 
-- [manage-dealership-platform](https://github.com/ali-hedax/manage-dealership-platform): Manage by HEDAX code and documentation
-- [source-auto-parts-platform](https://github.com/ali-hedax/source-auto-parts-platform): Source by HEDAX code and documentation
-
-## Repository contents
-
-- `HEDAX-Brand-Guide-FA.pdf`: official Persian brand guide v2.0.
-- `README.md`: Persian overview.
-- `README.en.md`: this English overview.
-
-The GitHub profile lives in [ali-hedax/ali-hedax](https://github.com/ali-hedax/ali-hedax).
-
-## Maintainer
-
-[ali-hedax](https://github.com/ali-hedax).
-
-Brand assets are owned by HEDAX. No open-source license or trademark license is granted by this repository. Request permission before redistribution or uses outside approved brand applications.
+HEDAX owns the brand assets. This repository grants no open-source or trademark licence. Request the owner’s permission before redistribution or use outside approved applications.
